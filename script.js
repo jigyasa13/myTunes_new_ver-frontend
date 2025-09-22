@@ -1,6 +1,6 @@
 // The URL for our backend API.
 // We will replace this with a live URL after deployment.
-const backendApiUrl = 'https://mytunes-new-ver-backend-1.onrender.com/';
+const backendApiUrl = 'https://mytunes-new-ver-backend-1.onrender.com';
 
 // Get the HTML elements we need
 const signupForm = document.getElementById('signup-form');
@@ -46,3 +46,4 @@ signupForm.addEventListener('submit', async (event) => {
     }
 
 });
+
